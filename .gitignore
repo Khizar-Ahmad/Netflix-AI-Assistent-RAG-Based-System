@@ -1,0 +1,46 @@
+# =========================
+# Environment Files
+# =========================
+.env
+frontend/.env
+backend/.env
+
+# =========================
+# Node.js (Frontend)
+# =========================
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# =========================
+# Python (Backend)
+# =========================
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# =========================
+# Build Folders
+# =========================
+dist/
+build/
+frontend/build/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
